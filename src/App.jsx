@@ -20,7 +20,7 @@ import SocialDock from "./components/SocialDock.jsx";
 // DATA
 const DATA = {
     name: "Aditi",
-    role: "Frontend Developer",
+    role: "Full Stack Developer",
     tagline: "Building elegant & user friendly interfaces",
     about:
         "Mainly working in the JavaScript ecosystem. A dedicated problem-solver who thrives on learning and building products that make a difference.",
@@ -41,30 +41,63 @@ const DATA = {
     projects: [
         {
             id: 1,
-            title: "ShopSpace-[e-commerce-Dashboard]",
+            title: "Inventiq",
             description:
-                "A high-performance, data-dense administrative interface built to manage platform services, user subscriptions, and real-time retail analytics.",
-            tags: ["Tailwind", "React.js","Charts","Dashboard"],
+                "An integrated inventory and operations management system for small to medium tier businesses, centralizing fragmented and manual workflows.",
+            tags: ["Inventory", "Operations", "Management"],
             year: "2026",
             color: "#E8F4FD",
+            link: "https://github.com/AditiT30/inventiq.git",
         },
         {
             id: 2,
-            title: "MovieBase",
+            title: "Nyaya Engine",
             description:
-                "A high-performance movie discovery application built with React 19 and Tailwind CSS, featuring real-time data fetching from TMDB and a custom-built trending system using Appwrite.",
-            tags: ["Frontend", "React.js", "TMDB API"],
-            year: "2025",
+                "A source-sensitive epistemic reasoning engine inspired by Nyaya philosophy, with pramana-aware mapping and confidence-weighted beliefs.",
+            tags: ["AI", "Reasoning", "Philosophy"],
+            year: "2026",
             color: "#FDE8F4",
+            link: "https://github.com/AditiT30/nyaya-engine",
         },
         {
             id: 3,
-            title: "ManasCare",
+            title: "Recruit AI",
             description:
-                "A comprehensive wellness and healthcare management platform designed to streamline patient-provider interactions and simplify health tracking.",
-            tags: ["React", "Chatbot", "Analytics"],
-            year: "2025",
+                "A high-performance recruitment platform that automates top-of-funnel hiring with Claude reasoning and a Murf Falcon voice interface.",
+            tags: ["AI", "Recruitment", "Voice"],
+            year: "2026",
             color: "#E8FDE8",
+            link: "https://github.com/AditiT30/recruit-ai",
+        },
+        {
+            id: 4,
+            title: "NodeStream",
+            description:
+                "A high-performance media orchestration engine and streaming platform with real-time telemetry and asset optimization strategies.",
+            tags: ["React", "Streaming", "Telemetry"],
+            year: "2026",
+            color: "#FFF4E8",
+            link: "https://github.com/AditiT30/NodeStream",
+        },
+        {
+            id: 5,
+            title: "MovieBase",
+            description:
+                "A movie discovery platform built with React and Tailwind CSS, featuring optimized API fetching and a real-time trending system powered by Appwrite.",
+            tags: ["React", "Tailwind", "Appwrite"],
+            year: "2025",
+            color: "#F0E8FD",
+            link: "https://github.com/AditiT30/MovieBase",
+        },
+        {
+            id: 6,
+            title: "Dish Drop",
+            description:
+                "A food ordering app currently in progress.",
+            tags: ["Food", "Ordering", "In Progress"],
+            year: "2026",
+            color: "#E8FDFB",
+            link: "https://github.com/AditiT30/DishDrop",
         },
     ],
     blogs: [
